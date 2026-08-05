@@ -3,7 +3,10 @@
  * Connects to Node/Express/MongoDB Backend
  */
 
-const API_URL = 'http://localhost:5000/api/subscriptions';
+// Dynamically switch API endpoint based on hosting environment
+const API_URL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
+  ? 'http://localhost:5000/api/subscriptions'
+  : 'https://YOUR-BACKEND-RENDER-URL.onrender.com/api/subscriptions'; // Replace this URL after deploying your backend!
 
 /**
  * Retrieves all subscriptions from the database via REST API.
