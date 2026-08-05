@@ -1,0 +1,144 @@
+/* Design tokens for Futuristic Glow UI Theme */
+
+:root {
+  /* Typography */
+  --font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Space Charcoal Palette (Dark Mode First) */
+  --bg-primary: #05070c;
+  --bg-secondary: #0b0f19;
+  --bg-tertiary: #131a2b;
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #4b5563;
+  
+  /* Accent Colors */
+  --color-primary: #818cf8;
+  --color-primary-hover: #6366f1;
+  --color-primary-glow: rgba(99, 102, 241, 0.2);
+  
+  /* Aurora Gradients */
+  --aurora-gradient-1: linear-gradient(135deg, #a855f7 0%, #3b82f6 100%);
+  --aurora-gradient-2: linear-gradient(135deg, #0ea5e9 0%, #10b981 100%);
+  --aurora-gradient-3: linear-gradient(135deg, #f59e0b 0%, #ec4899 100%);
+  
+  /* Glassmorphism Configuration */
+  --glass-bg: rgba(13, 18, 30, 0.55);
+  --glass-bg-hover: rgba(19, 28, 48, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-border-hover: rgba(255, 255, 255, 0.12);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+  --glass-shadow-hover: 0 12px 40px 0 rgba(0, 0, 0, 0.7);
+  
+  /* Plan Tier Glows & Colors */
+  /* Free Tier: Soft grey */
+  --tier-free-color: #94a3b8;
+  --tier-free-glow: 0 0 20px rgba(148, 163, 184, 0.05);
+  --tier-free-border: rgba(148, 163, 184, 0.1);
+  --tier-free-bg: rgba(148, 163, 184, 0.02);
+
+  /* Basic Tier: Cool Blue */
+  --tier-basic-color: #60a5fa;
+  --tier-basic-glow: 0 0 20px rgba(96, 165, 250, 0.15);
+  --tier-basic-border: rgba(96, 165, 250, 0.2);
+  --tier-basic-bg: rgba(96, 165, 250, 0.02);
+  
+  /* Pro Tier: Aurora Purple-Cyan */
+  --tier-pro-color: #c084fc;
+  --tier-pro-glow: 0 0 25px rgba(168, 85, 247, 0.25);
+  --tier-pro-border: rgba(168, 85, 247, 0.35);
+  --tier-pro-bg: rgba(168, 85, 247, 0.03);
+  --tier-pro-gradient: linear-gradient(135deg, #a855f7, #06b6d4);
+  
+  /* Business Tier: Emerald Green */
+  --tier-business-color: #34d399;
+  --tier-business-glow: 0 0 25px rgba(16, 185, 129, 0.25);
+  --tier-business-border: rgba(16, 185, 129, 0.35);
+  --tier-business-bg: rgba(16, 185, 129, 0.03);
+  --tier-business-gradient: linear-gradient(135deg, #10b981, #0ea5e9);
+  
+  /* Enterprise Tier: Gold + Violet */
+  --tier-enterprise-color: #fbbf24;
+  --tier-enterprise-glow: 0 0 35px rgba(251, 191, 36, 0.35);
+  --tier-enterprise-border: rgba(251, 191, 36, 0.4);
+  --tier-enterprise-bg: rgba(251, 191, 36, 0.04);
+  --tier-enterprise-gradient: linear-gradient(135deg, #fbbf24, #d946ef);
+
+  /* Validity Status Colors */
+  --status-active: #10b981;
+  --status-active-glow: rgba(16, 185, 129, 0.3);
+  
+  --status-warning: #f59e0b;
+  --status-warning-glow: rgba(245, 158, 11, 0.4);
+  
+  --status-danger: #ef4444;
+  --status-danger-glow: rgba(239, 68, 68, 0.3);
+
+  --status-lifetime-gradient: linear-gradient(90deg, #ff007f, #7f00ff, #00f0ff, #00ff7f, #ff007f);
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  
+  /* Radii */
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 18px;
+  --border-radius-xl: 28px;
+  
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-slow: 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Light Mode Adaptations - Futuristic Light Glassmorphism */
+body.light-theme {
+  --bg-primary: #f0f3f8;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #e2e8f0;
+  
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  
+  --color-primary: #4f46e5;
+  --color-primary-hover: #3730a3;
+  --color-primary-glow: rgba(79, 70, 229, 0.1);
+  
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-bg-hover: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(0, 0, 0, 0.05);
+  --glass-border-hover: rgba(0, 0, 0, 0.1);
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.06);
+  --glass-shadow-hover: 0 12px 40px 0 rgba(31, 38, 135, 0.12);
+  
+  /* Shifting Tiers to be readable on light background */
+  --tier-free-color: #64748b;
+  --tier-free-glow: 0 0 15px rgba(100, 116, 139, 0.05);
+  --tier-free-border: rgba(100, 116, 139, 0.15);
+  --tier-free-bg: rgba(100, 116, 139, 0.02);
+
+  --tier-basic-color: #2563eb;
+  --tier-basic-glow: 0 0 15px rgba(37, 99, 235, 0.08);
+  --tier-basic-border: rgba(37, 99, 235, 0.18);
+  --tier-basic-bg: rgba(37, 99, 235, 0.01);
+  
+  --tier-pro-color: #7c3aed;
+  --tier-pro-glow: 0 0 20px rgba(124, 58, 237, 0.12);
+  --tier-pro-border: rgba(124, 58, 237, 0.25);
+  --tier-pro-bg: rgba(124, 58, 237, 0.02);
+  
+  --tier-business-color: #059669;
+  --tier-business-glow: 0 0 20px rgba(5, 150, 105, 0.12);
+  --tier-business-border: rgba(5, 150, 105, 0.25);
+  --tier-business-bg: rgba(5, 150, 105, 0.02);
+  
+  --tier-enterprise-color: #d97706;
+  --tier-enterprise-glow: 0 0 25px rgba(217, 119, 6, 0.15);
+  --tier-enterprise-border: rgba(217, 119, 6, 0.3);
+  --tier-enterprise-bg: rgba(217, 119, 6, 0.03);
+}
