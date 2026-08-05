@@ -55,7 +55,7 @@ const DOM = {
 /**
  * Initialize the application
  */
-function init() {
+async function init() {
   // 1. Set up Theme (default to dark mode if not specified)
   const savedTheme = localStorage.getItem('sub_manager_theme');
   if (savedTheme === 'light') {
@@ -63,7 +63,7 @@ function init() {
   }
 
   // 2. Load initial data
-  state.subscriptions = getSubscriptions();
+  state.subscriptions = await getSubscriptions();
 
   // 3. Register all global event listeners
   registerEventListeners();
@@ -121,13 +121,13 @@ function initSpotlights() {
  * Handle subscription deletion
  * @param {string} id - Subscription ID to delete
  */
-function handleDelete(id) {
+async function handleDelete(id) {
   const subToDelete = state.subscriptions.find(sub => sub.id === id);
   if (!subToDelete) return;
 
   const confirmed = confirm(`Are you sure you want to delete ${subToDelete.name}?`);
   if (confirmed) {
-    state.subscriptions = deleteSubscription(id);
+    state.subscriptions = await deleteSubscription(id);
     render();
   }
 }
@@ -254,7 +254,7 @@ function registerEventListeners() {
   });
 
   // Handle modal submit
-  DOM.modalForm.addEventListener('submit', (e) => {
+  DOM.modalForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     // Get input values
@@ -284,10 +284,10 @@ function registerEventListeners() {
     if (state.editingSubId) {
       // Edit mode
       payload.id = state.editingSubId;
-      state.subscriptions = updateSubscription(payload);
+      state.subscriptions = await updateSubscription(payload);
     } else {
       // Create mode
-      state.subscriptions = addSubscription(payload);
+      state.subscriptions = await addSubscription(payload);
     }
 
     closeModal();
