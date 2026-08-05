@@ -22,9 +22,62 @@
     <!-- Header -->
     <header>
       <div class="brand">
-        <!-- Brand SVG Logo -->
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+        <!-- Brand SVG Logo (Gold & Red Layered Squircle App Icon) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+          <defs>
+            <!-- Gold-to-Red gradient for borders and icons -->
+            <linearGradient id="goldRedGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F59E0B" />
+              <stop offset="50%" stop-color="#EF4444" />
+              <stop offset="100%" stop-color="#B91C1C" />
+            </linearGradient>
+            <!-- Background squircle gradient -->
+            <linearGradient id="squircleBg" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#1E1E2F" />
+              <stop offset="100%" stop-color="#0F0F1A" />
+            </linearGradient>
+            <!-- Card fill gradient -->
+            <linearGradient id="frontCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1A2035" />
+              <stop offset="100%" stop-color="#0F1322" />
+            </linearGradient>
+          </defs>
+          
+          <!-- Outer border glow/squircle -->
+          <rect x="4" y="4" width="92" height="92" rx="22" fill="url(#squircleBg)" stroke="url(#goldRedGradient)" stroke-width="1.5" />
+          <rect x="8" y="8" width="84" height="84" rx="18" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1" />
+          
+          <!-- Floating background decorations (Clock, Sync, calendar, check) -->
+          <!-- Sync (Top center) -->
+          <path d="M46 22a6 6 0 017-3m1 6a6 6 0 01-7-3" stroke="#F59E0B" stroke-width="1" stroke-linecap="round" opacity="0.65" />
+          <!-- Clock (Top Left) -->
+          <circle cx="28" cy="28" r="5" stroke="#EF4444" stroke-width="1" opacity="0.75" />
+          <path d="M28 25.5v2.5h1.5" stroke="#EF4444" stroke-width="1" stroke-linecap="round" opacity="0.75" />
+          <!-- Calendar (Middle Left) -->
+          <rect x="22" y="44" width="8" height="8" rx="1.5" stroke="#F59E0B" stroke-width="1" opacity="0.7" />
+          <line x1="22" y1="47" x2="30" y2="47" stroke="#F59E0B" stroke-width="1" opacity="0.7" />
+          <!-- Settings/Gear (Top Right) -->
+          <circle cx="72" cy="28" r="4.5" stroke="#F59E0B" stroke-width="1.2" opacity="0.65" />
+          <!-- Checkmark (Middle Right) -->
+          <path d="M68 45l3 3 5-5" stroke="#10B981" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+
+          <!-- Layered Cards -->
+          <!-- Back Card (Card 3) -->
+          <rect x="36" y="32" width="38" height="24" rx="4" fill="rgba(255, 255, 255, 0.04)" stroke="rgba(255, 255, 255, 0.06)" stroke-width="0.75" />
+          <!-- Middle Card (Card 2) -->
+          <rect x="31" y="38" width="42" height="26" rx="4.5" fill="rgba(255, 255, 255, 0.08)" stroke="rgba(255, 255, 255, 0.09)" stroke-width="0.75" />
+          <!-- Front Card (Card 1) -->
+          <rect x="25" y="45" width="50" height="30" rx="5" fill="url(#frontCardBg)" stroke="url(#goldRedGradient)" stroke-width="1.2" />
+          
+          <!-- Front Card Details -->
+          <!-- Rupee Symbol -->
+          <text x="36" y="65" font-family="'Outfit', sans-serif" font-size="16" font-weight="900" fill="url(#goldRedGradient)" text-anchor="middle">₹</text>
+          <!-- Card Info lines -->
+          <rect x="46" y="51" width="22" height="2" rx="1" fill="#FFFFFF" opacity="0.8" />
+          <rect x="46" y="56" width="14" height="1.5" rx="0.75" fill="#94A3B8" opacity="0.5" />
+          <!-- Mini Progress Bar -->
+          <rect x="46" y="62" width="22" height="2.5" rx="1.25" fill="rgba(255, 255, 255, 0.08)" />
+          <rect x="46" y="62" width="17" height="2.5" rx="1.25" fill="url(#goldRedGradient)" />
         </svg>
         <h1>SubTrackr</h1>
       </div>
