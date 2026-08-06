@@ -36,4 +36,3 @@ This project is licensed under the MIT License.
 
 
 
-<img width="1571" height="869" alt="Screenshot 2026-08-05 195006" src="https://github.com/user-attachments/assets/cadaba26-50e4-488f-85f6-f2c22e010580" />
